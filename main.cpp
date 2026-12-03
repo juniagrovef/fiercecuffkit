@@ -28,18 +28,30 @@ void gcd_triple() {
     (void)g;
 }
 
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
 extern "C" int cedar_marble();
-extern "C" void gentle_orbit();
-extern "C" void cobalt_meadow();
-extern "C" void swift_summit();
+extern "C" void serene_hollow();
+extern "C" void mellow_prism();
 
 int main() {
     max_of_two();
     double_value();
     absolute_diff();
     gcd_triple();
-    gentle_orbit();
-    cobalt_meadow();
-    swift_summit();
+    power_of_two();
+    bit_flip();
+    serene_hollow();
+    mellow_prism();
     return cedar_marble();
 }
